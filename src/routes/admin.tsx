@@ -30,7 +30,7 @@ export const Route = createFileRoute("/admin")({
   component: AdminPage,
   head: () => ({
     meta: [
-      { title: "Admin â€” Portfolio CMS" },
+      { title: "Admin — Portfolio CMS" },
       { name: "description", content: "Private admin area for editing every portfolio section." },
       { name: "robots", content: "noindex, nofollow" },
     ],
@@ -120,7 +120,7 @@ function AdminDashboard() {
       <header className="border-b border-border">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
           <div>
-            <h1 className="text-lg font-semibold">Portfolio â€” Admin CMS</h1>
+            <h1 className="text-lg font-semibold">Portfolio — Admin CMS</h1>
             <p className="text-xs text-muted-foreground">Edit any section below. Changes go live for every visitor instantly.</p>
           </div>
           <a href="/" className="inline-flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-xs font-medium hover:bg-secondary">
@@ -444,7 +444,7 @@ function ContentTab({ sectionKey }: { sectionKey: ContentKey }) {
     onSuccess: () => {
       qc.invalidateQueries({ queryKey: ["site-content"] });
       setDirty(false);
-      setFlash("Saved â€” live on the site."); setTimeout(() => setFlash(null), 2500);
+      setFlash("Saved — live on the site."); setTimeout(() => setFlash(null), 2500);
     },
   });
   const resetMut = useMutation({
@@ -465,7 +465,7 @@ function ContentTab({ sectionKey }: { sectionKey: ContentKey }) {
         <div>
           <h2 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">{label}</h2>
           <p className="mt-1 text-xs text-muted-foreground">
-            Fill in the boxes below and press Save â€” the website updates for every visitor instantly.
+            Fill in the boxes below and press Save — the website updates for every visitor instantly.
             {isDefault ? " (Currently showing the standard text.)" : " (Your saved text is live.)"}
           </p>
         </div>
